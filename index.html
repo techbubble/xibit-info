@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Xibit - Sustainable Income for Artists. Building the future of art commerce on blockchain.">
+    <title>Xibit - The World's Art Intelligence</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+</head>
+<body>
+    <!-- Loading State -->
+    <div id="loading" class="loading-screen">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <img src="assets/xibit-light_1.svg" alt="Xibit Logo" class="logo">
+                <h1 class="hero-headline" id="heroHeadline"></h1>
+                <p class="hero-subheadline" id="heroSubheadline"></p>
+                <div class="hero-cta-container">
+                    <a href="" id="heroCTA" class="hero-cta-button" target="_blank" rel="noopener">
+                        <span class="cta-main-text" id="ctaMainText"></span>
+                        <span class="cta-sub-text" id="ctaSubText"></span>
+                        <i data-feather="arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Resources Section -->
+    <section class="section section-dark" id="resources">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="coreResourcesTitle"></h2>
+                <p id="coreResourcesDescription"></p>
+            </div>
+            <div class="resource-grid">
+                <a href="" id="linkWebsite" class="resource-card" target="_blank" rel="noopener">
+                    <div class="resource-icon">
+                        <i data-feather="globe"></i>
+                    </div>
+                    <h3>Xibit Website</h3>
+                    <p>Explore our platform and artist community</p>
+                </a>
+                <a href="" id="linkArtistIQ" class="resource-card" target="_blank" rel="noopener">
+                    <div class="resource-icon">
+                        <i data-feather="globe"></i>
+                    </div>
+                    <h3>artistIQ Discovery Preview</h3>
+                    <p>A preview of our AI semantic search with a subset of one artist's work.</p>
+                </a>
+                <!-- <a href="" id="linkDemoVideo" class="resource-card" target="_blank" rel="noopener">
+                    <div class="resource-icon">
+                        <i data-feather="play-circle"></i>
+                    </div>
+                    <h3>Demo Video</h3>
+                    <p>See the Xibit platform in action</p>
+                </a> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Podcast Section -->
+    <section class="section section-dark podcast-section" id="podcast">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="podcastTitle"></h2>
+                <p id="podcastDescription"></p>
+            </div>
+            <div class="podcast-player">
+                <div class="audio-player" id="audioPlayer">
+                    <button class="play-button" id="playButton" aria-label="Play">
+                        <i data-feather="play"></i>
+                    </button>
+                    <div class="audio-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <div class="audio-time">
+                            <span id="currentTime">0:00</span>
+                            <span id="duration">0:00</span>
+                        </div>
+                    </div>
+                    <div class="audio-controls">
+                        <button class="volume-button" id="volumeButton" aria-label="Mute/Unmute">
+                            <i data-feather="volume-2"></i>
+                        </button>
+                        <input type="range" class="volume-slider" id="volumeSlider" min="0" max="100" value="100">
+                    </div>
+                </div>
+                <audio id="podcastAudio" preload="metadata">
+                    <source src="" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section section-light cta-section" id="connect">
+        <div class="container">
+            <div class="section-header">
+                <h2 id="actionTitle"></h2>
+                <p id="actionDescription"></p>
+            </div>
+            <div class="cta-content">
+                <a href="" id="linkGoogleForm" class="cta-button-large">
+                    <i data-feather="mail"></i>
+                    Contact Founder Nik Kalyani
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

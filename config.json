@@ -1,0 +1,41 @@
+{
+  "hero": {
+    "headline": "Xibit: The World's Art Intelligence",
+    "subheadline": "Building the AI infrastructure powering the $60B global art economy",
+    "ctaText": "Get the Pitch Deck",
+    "ctaSubtext": ""
+  },
+  "links": {
+    "googleForm": "mailto:nik@xibit.app",
+    "deck": "https://drive.google.com/file/d/1veXfPmEppe7ziK_LwTCRgi1_zhbIN2on/view?usp=drive_link",
+    "website": "https://xibit.app",
+    "artistIQ": "https://ai.xibit.app",
+    "demoVideo": "https://drive.google.com/file/d/1TG7-xuUqz2cLlrM1AUQunMF9ZnOoV9mQ/view?usp=drive_link",
+    "podcast": "/public/podcast.m4a",
+    "artsyReport": "https://www.artsy.net/article/artsy-editorial-art-market-trends-2025"
+  },
+  "contact": {
+    "name": "Nik",
+    "email": "nik@xibit.io",
+    "twitter": "https://twitter.com/yourhandle",
+    "linkedin": "https://linkedin.com/in/yourprofile"
+  },
+  "sections": {
+    "coreResources": {
+      "title": "Explore Xibit",
+      "description": "Dive into our platform, preview ArtistIQ, and see what we're building"
+    },
+    "explore": {
+      "title": "Learn More",
+      "description": "Market insights and additional resources"
+    },
+    "podcast": {
+      "title": "Listen to the Story",
+      "description": "AI-generated podcast walkthrough of our vision"
+    },
+    "action": {
+      "title": "Stay Connected",
+      "description": "Interested in learning more or getting involved?"
+    }
+  }
+}
